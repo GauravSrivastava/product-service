@@ -36,16 +36,16 @@ Welcome to **Product Service**, a lightweight Spring Boot microservice that prov
 
 ## 🛠️ Tech Stack
 
-| Component | Technology |
-| :-- | :-- |
-| Language | Java 17 |
-| Framework | Spring Boot 3.x |
-| Build Tool | Maven |
-| Database (Dev) | MongoDB |
-| Database (Prod) | PostgreSQL / MySQL |
-| API Documentation | Springdoc OpenAPI |
+| Component | Technology               |
+| :-- |:-------------------------|
+| Language | Java 21                  |
+| Framework | Spring Boot 3.x          |
+| Build Tool | Maven                    |
+| Database (Dev) | MongoDB                  |
+| Database (Prod) | PostgreSQL / MySQL       |
+| API Documentation | Springdoc OpenAPI        |
 | Containerization | Docker \& Docker Compose |
-| Testing | JUnit 5, Mockito |
+| Testing | JUnit 5, Mockito         |
 
 
 ***
@@ -84,7 +84,7 @@ product-service/
 
 ### Prerequisites
 
-- Java 17 or higher
+- Java 21 or higher
 - Maven 3.6+
 - Docker \& Docker Compose
 
@@ -172,7 +172,7 @@ Content-Type: application/json
 Swagger UI is available at:
 
 ```
-http://localhost:8080/swagger-ui.html
+http://localhost:8080/swagger-ui/index.html
 ```
 
 
